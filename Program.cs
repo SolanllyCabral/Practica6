@@ -5,30 +5,30 @@
         static void Main(string[] args)
         {
             #region Ejercicio 1
-            //Console.WriteLine("Calculadora de días de vida.");
-            //Console.Write("Ingrese su fecha de nacimiento (yyyy-MM-dd): ");
-            //string fecha = Console.ReadLine();
+            Console.WriteLine("Calculadora de días de vida.");
+            Console.Write("Ingrese su fecha de nacimiento (yyyy-MM-dd): ");
+            string fecha = Console.ReadLine();
 
-            //DateTime fechaNacimiento = DateTime.Parse(fecha);
-            //DateTime fechaActual = DateTime.Now;
+            DateTime fechaNacimiento = DateTime.Parse(fecha);
+            DateTime fechaActual = DateTime.Now;
 
-            //TimeSpan diferencia = fechaActual - fechaNacimiento;
+            TimeSpan diferencia = fechaActual - fechaNacimiento;
 
-            //int diasVivo = (int)diferencia.TotalDays;
+            int diasVivo = (int)diferencia.TotalDays;
 
-            //Console.WriteLine($"Tienes {diasVivo} días de vida");
+            Console.WriteLine($"Tienes {diasVivo} días de vida");
             #endregion
 
             #region Ejercicio 2
-            //Console.WriteLine("Ingresa tu nombre completo");
+            Console.WriteLine("Ingresa tu nombre completo");
 
-            //string nombre = Console.ReadLine()!;
+            string nombre = Console.ReadLine()!;
 
-            //string nombreSinEspacios = nombre.Trim();
-            
-            //string nombreMayuscula = nombreSinEspacios.ToUpper();
+            string nombreSinEspacios = nombre.Trim();
 
-            //Console.WriteLine(nombreMayuscula);
+            string nombreMayuscula = nombreSinEspacios.ToUpper();
+
+            Console.WriteLine(nombreMayuscula);
             #endregion
 
             #region Ejercicio 3
